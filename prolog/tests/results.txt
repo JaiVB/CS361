@@ -1,0 +1,46 @@
+SWI-Prolog version 9.0.4 for x86_64-linux
+## tests/test_0_predicate_logic.pl
+% PL-Unit: syllogism ... passed 0.000 sec
+% PL-Unit: resolution .. passed 0.000 sec
+% PL-Unit: unification ...... passed 0.000 sec
+% All 11 tests passed
+## tests/test_1_likes.pl
+% PL-Unit: likes ........ passed 0.001 sec
+% All 8 tests passed
+## tests/test_2_logic_programs.pl
+% PL-Unit: propositional ..... passed 0.000 sec
+% PL-Unit: royal_family .......... passed 0.001 sec
+% All 15 tests passed
+## tests/test_3_explicit_definitions.pl
+% PL-Unit: f_explicit ..... passed 0.000 sec
+% PL-Unit: g_explicit ...... passed 0.000 sec
+% All 11 tests passed
+## tests/test_4_speaks.pl
+% PL-Unit: speaks ... passed 0.000 sec
+% PL-Unit: talkswith ....... passed 0.000 sec
+% All 10 tests passed
+## tests/test_5_recursion.pl
+% PL-Unit: factorial ........ passed 0.001 sec
+% PL-Unit: fib ....... passed 0.001 sec
+% All 15 tests passed
+## tests/test_6_lists.pl
+% PL-Unit: member ...... passed 0.000 sec
+% PL-Unit: append ..... passed 0.000 sec
+% PL-Unit: list_notation ... passed 0.000 sec
+% All 14 tests passed
+## tests/test_7_cut.pl
+% PL-Unit: f_with_cut ... passed 0.000 sec
+% PL-Unit: bubble_sort ........ passed 0.008 sec
+% PL-Unit: cut_is_not_identical .. passed 0.000 sec
+% All 13 tests passed
+## tests/test_builtins.pl
+% PL-Unit: arithmetic ....... passed 0.001 sec
+% PL-Unit: comparisons ....... passed 0.001 sec
+% PL-Unit: type_checks ........ passed 0.001 sec
+% PL-Unit: builtin_list_predicates ... passed 0.008 sec
+% PL-Unit: remaining_functions ............ passed 0.002 sec
+% All 37 tests passed
+## tests/test_extensive.pl
+% PL-Unit: extensive ....... passed 0.053 sec
+% All 7 tests passed
+Prolog: all test files passed

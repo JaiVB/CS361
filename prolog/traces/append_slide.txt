@@ -1,0 +1,9 @@
+?- append([english,russian],[spanish],L).
+ T [15] Call: append([english, russian], [spanish], _G)
+ T [24] Call: append([russian], [spanish], _G)
+ T [33] Call: append([], [spanish], _G)
+ T [33] Exit: append([], [spanish], [spanish])
+ T [24] Exit: append([russian], [spanish], [russian, spanish])
+ T [15] Exit: append([english, russian], [spanish], [english, russian, spanish])
+answer: append([english,russian],[spanish],[english,russian,spanish])
+1 answer(s)

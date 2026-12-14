@@ -1,0 +1,7 @@
+?- g(victoria,george5).
+ T [16] Call: p(victoria, _G)
+ T [16] Exit: p(victoria, edward7)
+ T [16] Call: p(edward7, george5)
+ T [16] Exit: p(edward7, george5)
+answer: g(victoria,george5)
+1 answer(s)

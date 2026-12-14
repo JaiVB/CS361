@@ -1,0 +1,106 @@
+## tests/test_01_expressions.sml
+  PASS  slide 7: f(2,3) = 8.5
+  PASS  f(~3,0) = 10.5
+  PASS  3 + 2 = 5
+  PASS  sqrt 2 squared is 2
+  PASS  not true
+  PASS  andalso / orelse
+  PASS  three = 3, five = 5, sum = 8
+RESULT: 7 passed, 0 failed
+## tests/test_02_functions.sml
+  PASS  double 222 = 444
+  PASS  double 0 and negative
+  PASS  max(3,2,2) = 3
+  PASS  max agrees with Int.max on all triples from ~3..3
+  PASS  factorial 0, 5, 10
+  PASS  factorial n = n * factorial (n-1), n = 1..12
+  PASS  slide gcd values: 6, 1, 1, 5
+  PASS  gcd matches brute force for all pairs 1..60
+RESULT: 8 passed, 0 failed
+## tests/test_03_tuples.sml
+  PASS  #1 t1 = 1
+  PASS  #1 t2 = 4
+  PASS  #2 t2 = (5.0, 6)
+  PASS  #3 t3 = nine
+RESULT: 4 passed, 0 failed
+## tests/test_04_lists.sml
+  PASS  hd / tl
+  PASS  hd [] raises Empty
+  PASS  tl [] raises Empty
+  PASS  cons
+  PASS  list equality depends on order
+  PASS  concat slide example
+  PASS  concat matches @ on every pair of samples
+  PASS  length [1,2,3] = 3
+  PASS  length counts outer elements only
+  PASS  length matches List.length
+  PASS  doubleall slide example
+  PASS  doubleall matches map
+  PASS  reverse [1,2,3]
+  PASS  reverse matches List.rev
+  PASS  reverse twice is identity
+RESULT: 15 passed, 0 failed
+## tests/test_05_equality_patterns.sml
+  PASS  slide 36 equalities
+  PASS  reverse
+  PASS  fact 0, 5, 10
+  PASS  reverse1 works on reals
+  PASS  reverse1 works on ints and empty list
+RESULT: 5 passed, 0 failed
+## tests/test_06_higher_order.sml
+  PASS  reverse by patterns matches List.rev
+  PASS  apply square
+  PASS  apply double
+  PASS  apply matches map
+  PASS  apply on empty list
+  PASS  exp 2^10, x^0
+  PASS  exp1 (curried) agrees with exp
+  PASS  partial application: powers of 3 and 10
+RESULT: 8 passed, 0 failed
+## tests/test_07_datatypes.sml
+  PASS  plus 1 1 = 2
+  PASS  times 1 1 = 1
+  PASS  natint 3
+  PASS  intnat 3
+  PASS  natint (intnat n) = n
+  PASS  plus matches + for 0..15
+  PASS  times matches * for 0..15
+RESULT: 7 passed, 0 failed
+## tests/test_08_binary_trees.sml
+  PASS  slide 49 lookups
+  PASS  lookup is true exactly for the keys of Tree, ~2..12
+  PASS  left_subtree / right_subtree / label
+  PASS  subtrees of an empty tree are empty
+  PASS  label btempty raises the exception
+  PASS  inorder Tree
+  PASS  preorder Tree
+  PASS  postorder Tree
+  PASS  inorder Expression
+  PASS  preorder Expression
+  PASS  postorder Expression
+  PASS  Tree1, Tree2
+  PASS  Tree4 postorder
+  PASS  inorder of a search tree is sorted (10 shapes)
+  PASS  lookup finds every key and no others (10 shapes)
+RESULT: 15 passed, 0 failed
+## tests/test_class_notes.sml
+  PASS  class double 3.0 = 6.0
+  PASS  class min
+  PASS  fib 27 = 196418
+  PASS  fib 0, 1, 10
+  PASS  sum 10 = 55
+  PASS  sum n = n(n+1)/2
+  PASS  map f [1,2,4] = [5,5,5]
+  PASS  class lookup
+  PASS  t2 is not a search tree, so lookup misses 3
+  PASS  class traversals
+  PASS  combined notes file loads
+RESULT: 11 passed, 0 failed
+## errors/ (slide examples that must not type-check)
+  PASS  errors/cons_mismatch.sml rejected
+  PASS  errors/double_real.sml rejected
+  PASS  errors/mixed_list.sml rejected
+  PASS  errors/real_equality.sml rejected
+  PASS  errors/reverse_reals.sml rejected
+  PASS  errors/tuple_index.sml rejected
+polyml: all 86 checks passed

@@ -1,0 +1,13 @@
+?- c.
+ T [15] Call: c
+ T [24] Call: a
+ T [33] Call: e
+ T [33] Exit: e
+ T [33] Call: f
+ T [33] Exit: f
+ T [24] Exit: a
+ T [24] Call: b
+ T [24] Exit: b
+ T [15] Exit: c
+answer: c
+1 answer(s)

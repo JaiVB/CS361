@@ -1,0 +1,6 @@
+?- talkswith(bob,allen).
+ T [16] Call: speaks(bob, _G)
+ T [16] Exit: speaks(bob, english)
+ T [16] Call: speaks(allen, english)
+ T [16] Fail: speaks(allen, english)
+0 answer(s)
